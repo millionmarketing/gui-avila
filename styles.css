@@ -778,7 +778,7 @@ details.curriculum li::before { content: counter(c, decimal-leading-zero); font:
    ========================================================= */
 .hero-vsl { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .hero-vsl .hero-copy { max-width: 940px; }
-.hero-vsl h1 { margin: 0 0 22px; }
+.hero-vsl h1 { margin: 0 0 22px; font-size: clamp(36px, 4.3vw, 54px); line-height: 1.06; }
 .hero-vsl .subtitle { max-width: 700px; margin: 0 auto; }
 
 .vsl {
@@ -827,7 +827,7 @@ details.curriculum li::before { content: counter(c, decimal-leading-zero); font:
 .hero-vsl .trust-row { justify-content: center; }
 
 @media (max-width: 768px) {
-  .hero-vsl h1 { margin-bottom: 16px; }
+  .hero-vsl h1 { margin-bottom: 16px; font-size: clamp(28px, 7.6vw, 36px); }
   .vsl { margin-top: 28px; padding: 5px; border-radius: 20px; }
   .vsl__poster, .vsl iframe, .vsl video { border-radius: 15px; }
   .vsl__play { width: 66px; height: 66px; margin: -33px 0 0 -33px; box-shadow: 0 0 0 1px rgba(255,255,255,.3) inset, 0 0 0 7px rgba(245,185,66,.16), 0 14px 40px rgba(245,185,66,.55); }
